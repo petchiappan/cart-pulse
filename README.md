@@ -7,6 +7,10 @@ Semantics, then use that shared business context in a Genie Agent.
 The ingestion notebook, [`notebooks/data_ingestion.ipynb`](notebooks/data_ingestion.ipynb),
 loads the Olist CSVs into `ecommerce_mvp.bronze`.
 
+The companion Databricks SQL notebook,
+[`notebooks/data_modeling.sql`](notebooks/data_modeling.sql), creates the Silver
+layer, sales fact and dimensions, daily KPI view, and reconciliation checks.
+
 ## 1. What you are creating
 
 Genie Ontology combines two kinds of knowledge:
